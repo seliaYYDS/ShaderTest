@@ -1,0 +1,61 @@
+{
+  "vertex": "shadertest:explosion_magic_post",
+  "fragment": "shadertest:explosion_magic_post",
+  "samplers": [
+    { "name": "DiffuseSampler" }
+  ],
+  "attributes": [
+    "Position",
+    "UV0"
+  ],
+  "uniforms": [
+    {
+      "name": "Time",
+      "type": "float",
+      "count": 1,
+      "values": [ 0.0 ]
+    },
+    {
+      "name": "Darken",
+      "type": "float",
+      "count": 1,
+      "values": [ 0.0 ]
+    },
+    {
+      "name": "Collapse",
+      "type": "float",
+      "count": 1,
+      "values": [ 0.0 ]
+    },
+    {
+      "name": "Flash",
+      "type": "float",
+      "count": 1,
+      "values": [ 0.0 ]
+    },
+    {
+      "name": "Heat",
+      "type": "float",
+      "count": 1,
+      "values": [ 0.0 ]
+    },
+    {
+      "name": "FocusCenter",
+      "type": "float",
+      "count": 2,
+      "values": [ 0.5, 0.5 ]
+    },
+    {
+      "name": "FocusRadius",
+      "type": "float",
+      "count": 1,
+      "values": [ 0.24 ]
+    },
+    {
+      "name": "ScreenSize",
+      "type": "float",
+      "count": 2,
+      "values": [ 1.0, 1.0 ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "item.shadertest.black_hole_generator": "Black Hole Generator",
+  "item.shadertest.sky_laser_emitter": "Sky Laser Emitter",
+  "entity.shadertest.black_hole": "Black Hole",
+  "entity.shadertest.sky_laser_target": "Sky Laser Target",
+  "message.shadertest.sky_mode.enter": "Sky mode: WASD move, right click fires, Shift + right click exits",
+  "message.shadertest.sky_mode.exit": "Exited sky mode",
+  "item.shadertest.explosion_staff": "Explosion Staff",
+  "entity.shadertest.explosion_magic": "Explosion Magic"
+}

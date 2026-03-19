@@ -1,0 +1,10 @@
+{
+  "item.shadertest.black_hole_generator": "黑洞生成器",
+  "item.shadertest.sky_laser_emitter": "天激光束发射器",
+  "entity.shadertest.black_hole": "黑洞",
+  "entity.shadertest.sky_laser_target": "天激光标记",
+  "message.shadertest.sky_mode.enter": "已进入天基模式：WASD移动，右键召唤天际光束，Shift+右键退出",
+  "message.shadertest.sky_mode.exit": "已退出天基模式",
+  "item.shadertest.explosion_staff": "爆裂法杖",
+  "entity.shadertest.explosion_magic": "爆裂魔法"
+}

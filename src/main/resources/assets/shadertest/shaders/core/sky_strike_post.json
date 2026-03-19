@@ -1,0 +1,49 @@
+{
+  "vertex": "shadertest:sky_strike_post",
+  "fragment": "shadertest:sky_strike_post",
+  "samplers": [
+    { "name": "DiffuseSampler" }
+  ],
+  "attributes": [
+    "Position",
+    "UV0"
+  ],
+  "uniforms": [
+    {
+      "name": "Intensity",
+      "type": "float",
+      "count": 1,
+      "values": [ 0.0 ]
+    },
+    {
+      "name": "Time",
+      "type": "float",
+      "count": 1,
+      "values": [ 0.0 ]
+    },
+    {
+      "name": "StrikeCenter",
+      "type": "float",
+      "count": 2,
+      "values": [ 0.5, 0.5 ]
+    },
+    {
+      "name": "FocusRadius",
+      "type": "float",
+      "count": 1,
+      "values": [ 0.2 ]
+    },
+    {
+      "name": "ScreenSize",
+      "type": "float",
+      "count": 2,
+      "values": [ 1.0, 1.0 ]
+    },
+    {
+      "name": "RadarStrength",
+      "type": "float",
+      "count": 1,
+      "values": [ 0.0 ]
+    }
+  ]
+}
